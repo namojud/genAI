@@ -48,3 +48,8 @@ dependencies:
     - feedparser
     - twilio
     - pydub
+    - opencv-python
+    - pyzbar
+    - pillow
+    - PyMuPDF
+    - lxml
